@@ -40,6 +40,31 @@ body {
 	background: #efefef;
 }
 
+.arch-illustration {
+	position: relative;
+	margin: 0;
+}
+
+.arch-illustration figcaption {
+	position: absolute;
+	right: 15px;
+	bottom: 15px;
+	padding: 6px 10px;
+	background: rgba(0, 0, 0, 0.55);
+	color: #fff;
+	font-size: 14px;
+	line-height: 1.4;
+}
+
+@media screen and (max-width: 768px) {
+	.arch-illustration figcaption {
+		right: 10px;
+		bottom: 10px;
+		padding: 3px 6px;
+		font-size: 10px;
+	}
+}
+
 
 /*內文p*/
 p {
